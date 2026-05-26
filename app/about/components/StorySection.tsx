@@ -20,7 +20,7 @@ export default function StorySection() {
                 >
                     <div className="w-full h-[500px] rounded-4xl overflow-hidden group shadow-2xl relative">
                         <Image
-                            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
+                            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
                             alt="Team discussing ideas"
                             fill
                             className="object-cover grayscale opacity-90 group-hover:scale-105 transition-transform duration-700"

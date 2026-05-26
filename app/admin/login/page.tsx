@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import {SubmitEvent, useState} from "react";
 import { signIn } from "next-auth/react";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
@@ -14,7 +14,7 @@ export default function LoginPage() {
     const [isLoading, setIsLoading] = useState(false);
     const router = useRouter();
 
-    const handleSubmit = async (e: React.FormEvent) => {
+    const handleSubmit = async (e: SubmitEvent) => {
         e.preventDefault();
         setIsLoading(true);
         setError("");

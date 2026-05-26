@@ -13,6 +13,7 @@ import {
     FileText, 
     Link2, 
     Rocket,
+    Tag,
     ArrowRight
 } from "lucide-react";
 import Link from "next/link";
@@ -49,11 +50,11 @@ export default function AIEngineeringPage() {
             icon: <UserPlus className="w-8 h-8" />,
             desc: "We develop AI-powered recommendation systems that deliver personalized product, content, and service recommendations. Using machine learning algorithms, user behavior analysis, and predictive modeling, our solutions improve customer engagement and conversion rates. Businesses can enhance personalization, increase revenue, and deliver smarter digital experiences across platforms."
         },
-        {
-            title: "Document AI",
-            icon: <FileText className="w-8 h-8" />,
-            desc: "Our Document AI solutions automate document processing using machine learning, OCR, and natural language processing technologies. We extract, classify, and analyze data from invoices, contracts, forms, and reports. This intelligent automation reduces manual processing, improves accuracy, accelerates document workflows, and enables efficient data-driven business operations."
-        },
+        // {
+        //     title: "Document AI",
+        //     icon: <FileText className="w-8 h-8" />,
+        //     desc: "Our Document AI solutions automate document processing using machine learning, OCR, and natural language processing technologies. We extract, classify, and analyze data from invoices, contracts, forms, and reports. This intelligent automation reduces manual processing, improves accuracy, accelerates document workflows, and enables efficient data-driven business operations."
+        // },
         {
             title: "AI Integration Services",
             icon: <Link2 className="w-8 h-8" />,
@@ -63,6 +64,11 @@ export default function AIEngineeringPage() {
             title: "AI Product Development",
             icon: <BrainCircuit className="w-8 h-8" />,
             desc: "We design and build end-to-end AI products that transform innovative ideas into scalable intelligent applications. From AI strategy and data engineering to model development and deployment, our team delivers production-ready AI solutions. Businesses launch powerful AI-driven products that enable automation, personalization, and competitive digital innovation."
+        },
+        {
+            title: "Data Annotation",
+            icon: <Tag className="w-8 h-8" />,
+            desc: "Our data annotation services provide high-quality labeled datasets for training accurate machine learning and AI models. We deliver precise image, video, text, and audio annotation including bounding boxes, semantic segmentation, named entity recognition, and sentiment tagging. Businesses gain reliable, scalable, and human-verified training data that accelerates AI model development and improves real-world performance."
         }
     ];
 

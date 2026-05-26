@@ -35,7 +35,7 @@ export default function Footer() {
     ];
 
     return (
-        <div className="mt-20">
+        <div className="">
 
 
             {/* Dark Main Footer */}

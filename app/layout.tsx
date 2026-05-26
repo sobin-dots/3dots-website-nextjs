@@ -3,6 +3,7 @@ import { Outfit } from 'next/font/google';
 import './globals.css';
 
 import { Providers } from '@/components/Providers';
+import GoogleAnalytics from '@/components/GoogleAnalytics';
 
 const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit' });
 
@@ -22,6 +23,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body className={`${outfit.variable} font-sans antialiased bg-brand-50 text-slate-800`}>
+        <GoogleAnalytics />
         <Providers>{children}</Providers>
       </body>
     </html>

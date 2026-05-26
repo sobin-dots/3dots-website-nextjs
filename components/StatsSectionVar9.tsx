@@ -65,7 +65,7 @@ export default function StatsSectionVar9() {
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ delay: i * 0.1, duration: 0.8 }}
                         viewport={{ once: true }}
-                        className="bg-white p-12 rounded-[2.5rem] shadow-[0_20px_50px_rgba(0,0,0,0.03)] border border-white flex flex-col items-center group relative overflow-hidden"
+                        className="bg-white py-12 rounded-[2.5rem] shadow-[0_20px_50px_rgba(0,0,0,0.03)] border border-white flex flex-col items-center group relative overflow-hidden"
                     >
                         <div className="mb-10 w-16 h-16 rounded-full border border-slate-50 flex items-center justify-center text-brand/60 group-hover:bg-brand/5 group-hover:text-brand transition-all duration-700">
                             <item.icon className="w-8 h-8" strokeWidth={1} />

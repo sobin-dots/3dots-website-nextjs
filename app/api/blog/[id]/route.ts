@@ -46,9 +46,9 @@ export async function PUT(
       return NextResponse.json({ error: result.error.flatten() }, { status: 400 });
     }
 
-    const { 
-      title, slug, excerpt, content, image, thumbnail, 
-      category, readTime, published, status, reviewComment, tags
+    const {
+      title, slug, excerpt, content, image, thumbnail,
+      category, readTime, published, status, reviewComment, tags, featured
     } = result.data;
 
     // Construct valid update payload
@@ -65,6 +65,7 @@ export async function PUT(
     if (status !== undefined) updatePayload.status = status;
     if (reviewComment !== undefined) updatePayload.reviewComment = reviewComment;
     if (tags !== undefined) updatePayload.tags = { set: tags };
+    if (featured !== undefined) updatePayload.featured = featured;
 
     console.log("DEBUG: Target ID:", id);
     console.log("DEBUG: Final updatePayload:", JSON.stringify(updatePayload, null, 2));

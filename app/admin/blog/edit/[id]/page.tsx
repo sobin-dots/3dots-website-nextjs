@@ -35,6 +35,7 @@ export default function EditBlogPostPage({ params }: { params: Promise<{ id: str
     authorRole: "Editor",
     tags: [] as string[],
     reviewComment: "" as string | null,
+    featured: false,
   });
 
 
@@ -463,20 +464,39 @@ export default function EditBlogPostPage({ params }: { params: Promise<{ id: str
             </div>
 
             {isManager(session?.user?.role) ? (
-              <div className="pt-6 border-t border-slate-100 flex items-center justify-between">
-                <span className="text-sm font-medium text-slate-700">Published</span>
-                <button
-                  type="button"
-                  onClick={() => setFormData({ ...formData, published: !formData.published })}
-                  className={`w-12 h-6 rounded-full transition-all relative ${
-                    formData.published ? "bg-brand" : "bg-slate-200"
-                  }`}
-                >
-                  <div className={`absolute top-1 w-4 h-4 bg-white rounded-full transition-all ${
-                    formData.published ? "left-7" : "left-1"
-                  }`} />
-                </button>
-              </div>
+              <>
+                <div className="pt-6 border-t border-slate-100 flex items-center justify-between">
+                  <span className="text-sm font-medium text-slate-700">Published</span>
+                  <button
+                    type="button"
+                    onClick={() => setFormData({ ...formData, published: !formData.published })}
+                    className={`w-12 h-6 rounded-full transition-all relative ${
+                      formData.published ? "bg-brand" : "bg-slate-200"
+                    }`}
+                  >
+                    <div className={`absolute top-1 w-4 h-4 bg-white rounded-full transition-all ${
+                      formData.published ? "left-7" : "left-1"
+                    }`} />
+                  </button>
+                </div>
+                <div className="pt-4 flex items-center justify-between">
+                  <div className="flex flex-col">
+                    <span className="text-sm font-medium text-slate-700">Featured post</span>
+                    <span className="text-[11px] text-slate-400 font-light">Highlighted on the blog hero</span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setFormData({ ...formData, featured: !formData.featured })}
+                    className={`w-12 h-6 rounded-full transition-all relative ${
+                      formData.featured ? "bg-brand" : "bg-slate-200"
+                    }`}
+                  >
+                    <div className={`absolute top-1 w-4 h-4 bg-white rounded-full transition-all ${
+                      formData.featured ? "left-7" : "left-1"
+                    }`} />
+                  </button>
+                </div>
+              </>
             ) : (
                 <div className="pt-6 border-t border-slate-100 italic text-slate-400 text-xs">
                     Access Note: Saving changes will resubmit the article for editor review.

@@ -49,20 +49,20 @@ export default function LaunchpadHero() {
                         </div>
                     </motion.div>
 
-                    <motion.div 
-                        initial={{ opacity: 0, x: 30, scale: 0.95 }}
-                        whileInView={{ opacity: 1, x: 0, scale: 1 }}
-                        transition={{ duration: 0.8, delay: 0.2 }}
-                        viewport={{ once: true }}
-                        className="hidden lg:flex flex-col items-start bg-white/70 backdrop-blur-md border border-white p-6 rounded-4xl shadow-xl shadow-slate-200/40 relative z-20 w-[300px]"
-                    >
-                        <span className="bg-slate-800 text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-sm mb-3">Process</span>
-                        <h3 className="text-sm font-medium text-slate-800 mb-2 leading-snug">Design, Build, Launch</h3>
-                        <p className="text-xs font-light text-slate-500 mb-4 line-clamp-2">Move faster with the team actively scaling major digital ecosystems.</p>
-                        <button className="text-brand text-xs font-medium flex items-center gap-1 hover:gap-2 transition-all">
-                            View Framework <ArrowRight className="w-3 h-3" />
-                        </button>
-                    </motion.div>
+                    {/*<motion.div */}
+                    {/*    initial={{ opacity: 0, x: 30, scale: 0.95 }}*/}
+                    {/*    whileInView={{ opacity: 1, x: 0, scale: 1 }}*/}
+                    {/*    transition={{ duration: 0.8, delay: 0.2 }}*/}
+                    {/*    viewport={{ once: true }}*/}
+                    {/*    className="hidden lg:flex flex-col items-start bg-white/70 backdrop-blur-md border border-white p-6 rounded-4xl shadow-xl shadow-slate-200/40 relative z-20 w-[300px]"*/}
+                    {/*>*/}
+                    {/*    <span className="bg-slate-800 text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-sm mb-3">Process</span>*/}
+                    {/*    <h3 className="text-sm font-medium text-slate-800 mb-2 leading-snug">Design, Build, Launch</h3>*/}
+                    {/*    <p className="text-xs font-light text-slate-500 mb-4 line-clamp-2">Move faster with the team actively scaling major digital ecosystems.</p>*/}
+                    {/*    <button className="text-brand text-xs font-medium flex items-center gap-1 hover:gap-2 transition-all">*/}
+                    {/*        View Framework <ArrowRight className="w-3 h-3" />*/}
+                    {/*    </button>*/}
+                    {/*</motion.div>*/}
                 </div>
             </div>
 

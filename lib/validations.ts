@@ -15,7 +15,7 @@ export const blogPostSchema = z.object({
   reviewComment: z.string().optional().nullable(),
   date: z.string().or(z.date()).optional(),
   tags: z.array(z.string()).optional(),
-
+  featured: z.boolean().optional(),
 });
 
 export type BlogPostInput = z.infer<typeof blogPostSchema>;

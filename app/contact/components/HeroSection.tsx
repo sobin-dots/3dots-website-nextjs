@@ -39,9 +39,7 @@ export default function HeroSection() {
                         <span className="bg-brand text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-sm mb-3">Support</span>
                         <h3 className="text-sm font-medium text-slate-800 mb-2 leading-snug">Average Response</h3>
                         <p className="text-xs font-light text-slate-500 mb-4 line-clamp-2">Get back to you within 24 hours. Send us an inquiry about your next big project.</p>
-                        <button className="text-brand text-xs font-medium flex items-center gap-1 hover:gap-2 transition-all">
-                            Send Email <ArrowRight className="w-3 h-3" />
-                        </button>
+
                     </motion.div>
                 </div>
             </div>
