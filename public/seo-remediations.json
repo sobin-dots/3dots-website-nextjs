@@ -1,0 +1,43 @@
+{
+  "generator": "APEX Enterprise SEO & GEO Suite",
+  "domain": "https://3dots.co",
+  "appliedAt": "2026-12-08T10:38:47.296Z",
+  "batchId": "batch-mxekgqv4",
+  "approvedRules": [
+    {
+      "id": "rule-tech-l1-title-duplicate",
+      "title": "Title tag duplicate",
+      "category": "TECHNICAL"
+    },
+    {
+      "id": "rule-tech-l3-robots-missing",
+      "title": "robots.txt presence and valid directives",
+      "category": "TECHNICAL"
+    },
+    {
+      "id": "rule-geo-g2-org-schema",
+      "title": "Organization and LocalBusiness schema markup",
+      "category": "GEO"
+    },
+    {
+      "id": "rule-geo-g2-faq-schema",
+      "title": "FAQPage schema for conversational queries",
+      "category": "GEO"
+    },
+    {
+      "id": "rule-geo-g3-brand-cited-link",
+      "title": "Brand cited with a live hyperlink in AI answers",
+      "category": "GEO"
+    },
+    {
+      "id": "rule-geo-g3-brand-mentioned",
+      "title": "Brand mentioned in answer for primary buyer prompt",
+      "category": "GEO"
+    },
+    {
+      "id": "rule-geo-geo-extra-llms-full",
+      "title": "✨ Extended /llms-full.txt Deep Semantic Content Index",
+      "category": "GEO"
+    }
+  ]
+}
