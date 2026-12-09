@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://3dots.co#org",
+  "name": "3dots",
+  "url": "https://3dots.co",
+  "description": "3dots business operations, products, and services.",
+  "areaServed": "Nagercoil",
+  "knowsAbout": [
+    "Software & Technology",
+    "Autonomous AI",
+    "LLM Systems"
+  ]
+}
