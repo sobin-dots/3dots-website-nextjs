@@ -1,6 +1,34 @@
 # 3dots
-> Software & Technology
+
+> Your Virtual CTO — Strategic technology partner handling the full software development domain, from Startup Launchpad MVP development and Software Engineering to AI Engineering, IT & AI Consulting, and enterprise Workflow Automation.
+
+## Company Information
 - Website: https://3dots.co
-- Location: Nagercoil
-- Contact: approvals@3dots.co
-- Verified: 2026-12-08T10:38:47.296Z
+- Legal Entity: 3dots LLC
+- Contact Email: hello@3dots.co
+- Phone: +91 995 228 2868 (Mon–Fri, 9am–7pm IST)
+- Head Office: 317/4 Joe Daniel Street, Kottar-Parvathipuram Rd, Nagercoil, Tamil Nadu 629003, India
+- US Office: 3 DOTS LLC, 8 The Green STE B, Dover, DE 19901, USA
+- Socials:
+  - LinkedIn: https://www.linkedin.com/company/3dotstechcollective/
+  - Instagram: https://www.instagram.com/3dotstechcollective
+  - YouTube: https://www.youtube.com/@3dotstechcollective
+
+## Services
+- [Software Engineering](https://3dots.co/services/software-engineering): Enterprise-grade web, mobile, and cloud application development.
+- [AI Engineering](https://3dots.co/services/ai-engineering): Intelligent workflow automation, autonomous AI, and production LLM/AI systems.
+- [IT & AI Consulting](https://3dots.co/services/it-ai-consulting): Strategic technology leadership and Virtual CTO advisory services.
+- [Startup Launchpad](https://3dots.co/launchpad): Dedicated MVP design and engineering program for early-stage founders.
+
+## Key Pages
+- [Home](https://3dots.co/): Overview of 3dots services and capabilities.
+- [All Services](https://3dots.co/services): Full catalog of engineering and consulting offerings.
+- [About 3dots](https://3dots.co/about): Our story, mission, values, and engineering team.
+- [Insights & Blog](https://3dots.co/blog): Articles on software engineering, AI, startups, and execution.
+- [Careers](https://3dots.co/careers): Current job openings and internships at 3dots.
+- [Contact Us](https://3dots.co/contact): Book a strategy consultation or reach our offices.
+- [Sitemap](https://3dots.co/sitemap): Complete navigation directory of the 3dots website.
+
+## Structured Data
+- [Organization Schema](https://3dots.co/schema-organization.json)
+- [FAQ Schema](https://3dots.co/schema-faq.json)
