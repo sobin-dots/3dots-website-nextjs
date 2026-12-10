@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import ServicesSection from "@/components/ServicesSection";
@@ -12,6 +13,13 @@ import NewsletterSection from "@/components/NewsletterSection";
 import Footer from "@/components/Footer";
 import AboutSectionVar2 from "@/components/AboutSectionVar2";
 import Partners from "@/components/Partners";
+
+export const metadata: Metadata = {
+  title: "3dots | Software & Technology in Nagercoil",
+  description: "Discover 3dots in Nagercoil for Software & Technology. Explore our solutions and contact our team today.",
+  alternates: { canonical: "https://3dots.co" },
+  openGraph: { title: "3dots | Software & Technology in Nagercoil", description: "Discover 3dots in Nagercoil for Software & Technology. Explore our solutions and contact our team today.", url: "https://3dots.co" },
+};
 
 export default function Home() {
   return (
