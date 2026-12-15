@@ -144,45 +144,94 @@ export default function SoftwareEngineeringPage() {
                 </div>
             </section>
 
-            <Footer />
-              {/* APEX_SEO_SECTION_START */}
-      <section className="max-w-5xl mx-auto px-6 py-12 space-y-6 border-t border-slate-200">
-        <div className="space-y-2">
-          <h2 className="text-2xl font-bold tracking-tight">How 3dots Delivers Software Engineering in Nagercoil</h2>
-          <p className="text-base leading-relaxed opacity-80">
-            3dots provides reliable software & technology solutions tailored for growing businesses in Nagercoil and beyond.
-            Our team focuses on scalable architecture, transparent engineering workflows, and measurable outcomes for every project.
-          </p>
+            {/* APEX_SEO_SECTION_START */}
+      <section className="bg-slate-950 text-slate-100 py-20 px-6 md:px-12 lg:px-24">
+  <div className="max-w-6xl mx-auto space-y-16">
+    <div className="max-w-3xl space-y-6">
+      <div className="inline-block bg-cyan-950 border border-cyan-800 text-cyan-400 px-3 py-1 rounded text-xs font-mono uppercase tracking-wider">
+        Software Engineering • Nagercoil, Tamil Nadu
+      </div>
+      <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-white">
+        Enterprise-Grade Software Engineering by 3dots
+      </h2>
+      <p className="text-slate-300 text-lg leading-relaxed">
+        Based in the heart of Nagercoil, 3dots delivers sophisticated software engineering solutions tailored for modern businesses across diverse technological landscapes. As a premier technology firm rooted in the southern tip of Tamil Nadu, our engineering team builds resilient, scalable, and high-performance digital systems. We combine rigorous architectural standards with agile development methodologies to turn complex technical requirements into streamlined, production-ready software platforms.
+      </p>
+      <p className="text-slate-300 leading-relaxed">
+        Our core competency spans full-stack software development, cloud infrastructure design, API integration, and performance optimization. Whether you are scaling an existing enterprise system or engineering a greenfield application from the ground up, 3dots applies disciplined engineering practices to ensure long-term maintainability and security. By establishing our development hub in Nagercoil, we bridge global software standards with dedicated local technical talent, providing our clients with reliable, transparent, and top-tier execution capabilities.
+      </p>
+    </div>
+
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start bg-slate-900 border border-slate-800 p-8 md:p-12 rounded-2xl">
+      <div className="space-y-6">
+        <h3 className="text-2xl font-semibold text-white">Core Engineering Capabilities</h3>
+        <p className="text-slate-300 text-sm leading-relaxed">
+          At 3dots, our technical framework focuses on robust software architecture, clean codebases, and modern deployment pipelines. Our systematic approach ensures that every digital product we engineer meets strict performance and security parameters.
+        </p>
+        <ul className="space-y-3 text-slate-300 text-sm">
+          <li className="flex items-start">
+            <span className="text-cyan-400 mr-2 font-bold">▸</span>
+            <span><strong>Full-Stack Application Development:</strong> Architecting responsive front-end interfaces and robust back-end logic using modern frameworks and languages.</span>
+          </li>
+          <li className="flex items-start">
+            <span className="text-cyan-400 mr-2 font-bold">▸</span>
+            <span><strong>Cloud Architecture & DevOps:</strong> Designing resilient cloud environments, containerized deployments, and automated CI/CD pipelines.</span>
+          </li>
+          <li className="flex items-start">
+            <span className="text-cyan-400 mr-2 font-bold">▸</span>
+            <span><strong>API Design & System Integration:</strong> Building secure, scalable RESTful and GraphQL APIs to connect disparate enterprise systems seamlessly.</span>
+          </li>
+          <li className="flex items-start">
+            <span className="text-cyan-400 mr-2 font-bold">▸</span>
+            <span><strong>Legacy Modernization:</strong> Refactoring and upgrading outdated software systems to improve performance, security, and developer velocity.</span>
+          </li>
+          <li className="flex items-start">
+            <span className="text-cyan-400 mr-2 font-bold">▸</span>
+            <span><strong>Code Quality & Security Audits:</strong> Conducting systematic peer reviews, vulnerability assessments, and automated testing to ensure enterprise-grade stability.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div className="space-y-6">
+        <h3 className="text-2xl font-semibold text-white">Frequently Asked Questions</h3>
+        <div className="space-y-4">
+          <details className="group bg-slate-950 border border-slate-800 rounded-lg p-4 transition">
+            <summary className="font-medium text-slate-200 cursor-pointer list-none flex justify-between items-center">
+              What is the primary technology stack utilized by 3dots?
+              <span className="text-cyan-400 group-open:rotate-180 transition-transform">▼</span>
+            </summary>
+            <p className="text-slate-400 text-sm mt-3 leading-relaxed">
+              We leverage a diverse, modern technology stack tailored to the specific functional requirements of each project. Our engineers routinely work with robust server-side runtimes, modern JavaScript/TypeScript frameworks, relational and non-relational databases, and major cloud providers to construct scalable architectures.
+            </p>
+          </details>
+
+          <details className="group bg-slate-950 border border-slate-800 rounded-lg p-4 transition">
+            <summary className="font-medium text-slate-200 cursor-pointer list-none flex justify-between items-center">
+              How does 3dots manage software development lifecycles?
+              <span className="text-cyan-400 group-open:rotate-180 transition-transform">▼</span>
+            </summary>
+            <p className="text-slate-400 text-sm mt-3 leading-relaxed">
+              We follow disciplined agile methodologies characterized by iterative development sprints, continuous code reviews, automated testing, and transparent progress tracking. This ensures that stakeholders maintain clear visibility while maintaining flexibility to adapt to changing technical or business requirements.
+            </p>
+          </details>
+
+          <details className="group bg-slate-950 border border-slate-800 rounded-lg p-4 transition">
+            <summary className="font-medium text-slate-200 cursor-pointer list-none flex justify-between items-center">
+              Where is 3dots located and how do we engage with your team?
+              <span className="text-cyan-400 group-open:rotate-180 transition-transform">▼</span>
+            </summary>
+            <p className="text-slate-400 text-sm mt-3 leading-relaxed">
+              3dots is headquartered in Nagercoil, Tamil Nadu, operating as a dedicated software engineering hub. You can initiate an engagement by visiting our primary domain at https://3dots.co to connect directly with our engineering leadership to discuss your software architecture and development needs.
+            </p>
+          </details>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="space-y-2">
-            <h3 className="text-lg font-semibold">Key Software Engineering Capabilities</h3>
-            <ul className="list-disc pl-5 space-y-1 text-sm opacity-85">
-              <li>End-to-end software & technology strategy, design, and engineering</li>
-              <li>Modern performance, accessibility, and SEO-first technical foundations</li>
-              <li>Dedicated support and clear delivery milestones for teams in Nagercoil</li>
-            </ul>
-          </div>
-          <div className="space-y-2">
-            <h3 className="text-lg font-semibold">Frequently Asked Questions</h3>
-            <details className="border border-slate-200 rounded-lg p-3 text-sm">
-              <summary className="font-semibold cursor-pointer">What software engineering services does 3dots offer in Nagercoil?</summary>
-              <p className="mt-2 opacity-80">3dots delivers custom software & technology solutions designed around your business goals, timeline, and technical requirements.</p>
-            </details>
-            <details className="border border-slate-200 rounded-lg p-3 text-sm">
-              <summary className="font-semibold cursor-pointer">How can we get started with 3dots?</summary>
-              <p className="mt-2 opacity-80">Reach out through our contact page to schedule a consultation and review your project scope with our team.</p>
-            </details>
-          </div>
-        </div>
-        <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-200 text-sm">
-          <span className="opacity-70">Updated 2026 &bull; 3dots (Nagercoil)</span>
-          <a href="/contact" className="inline-flex items-center px-4 py-2 rounded-lg bg-slate-900 text-white font-semibold hover:opacity-90">
-            Talk to 3dots About Software Engineering
-          </a>
-        </div>
-      </section>
+      </div>
+    </div>
+  </div>
+</section>
       {/* APEX_SEO_SECTION_END */}
+            <Footer />
+              
     </main>
     );
 }
