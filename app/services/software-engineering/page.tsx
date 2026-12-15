@@ -91,7 +91,7 @@ export default function SoftwareEngineeringPage() {
                             className="hidden lg:flex flex-col items-start bg-white/70 backdrop-blur-md border border-white p-8 rounded-4xl shadow-xl shadow-slate-200/40 relative z-20 max-w-[340px]"
                         >
                             <span className="bg-brand text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-sm mb-4">Domain Focus</span>
-                            <h3 className="text-base font-semibold text-slate-800 mb-3 leading-snug">Scalable Architectures</h3>
+                            <h2 className="text-base font-semibold text-slate-800 mb-3 leading-snug">Scalable Architectures</h2>
                             <p className="text-sm font-light text-slate-500 mb-6">Building robust systems designed for performance, security, and exponential growth.</p>
                             <Link href="/contact" className="text-brand text-sm font-medium flex items-center gap-1 hover:gap-2 transition-all">
                                 Get technical estimate <ArrowRight className="w-4 h-4" />
@@ -145,6 +145,44 @@ export default function SoftwareEngineeringPage() {
             </section>
 
             <Footer />
-        </main>
+              {/* APEX_SEO_SECTION_START */}
+      <section className="max-w-5xl mx-auto px-6 py-12 space-y-6 border-t border-slate-200">
+        <div className="space-y-2">
+          <h2 className="text-2xl font-bold tracking-tight">How 3dots Delivers Software Engineering in Nagercoil</h2>
+          <p className="text-base leading-relaxed opacity-80">
+            3dots provides reliable software & technology solutions tailored for growing businesses in Nagercoil and beyond.
+            Our team focuses on scalable architecture, transparent engineering workflows, and measurable outcomes for every project.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="space-y-2">
+            <h3 className="text-lg font-semibold">Key Software Engineering Capabilities</h3>
+            <ul className="list-disc pl-5 space-y-1 text-sm opacity-85">
+              <li>End-to-end software & technology strategy, design, and engineering</li>
+              <li>Modern performance, accessibility, and SEO-first technical foundations</li>
+              <li>Dedicated support and clear delivery milestones for teams in Nagercoil</li>
+            </ul>
+          </div>
+          <div className="space-y-2">
+            <h3 className="text-lg font-semibold">Frequently Asked Questions</h3>
+            <details className="border border-slate-200 rounded-lg p-3 text-sm">
+              <summary className="font-semibold cursor-pointer">What software engineering services does 3dots offer in Nagercoil?</summary>
+              <p className="mt-2 opacity-80">3dots delivers custom software & technology solutions designed around your business goals, timeline, and technical requirements.</p>
+            </details>
+            <details className="border border-slate-200 rounded-lg p-3 text-sm">
+              <summary className="font-semibold cursor-pointer">How can we get started with 3dots?</summary>
+              <p className="mt-2 opacity-80">Reach out through our contact page to schedule a consultation and review your project scope with our team.</p>
+            </details>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-200 text-sm">
+          <span className="opacity-70">Updated 2026 &bull; 3dots (Nagercoil)</span>
+          <a href="/contact" className="inline-flex items-center px-4 py-2 rounded-lg bg-slate-900 text-white font-semibold hover:opacity-90">
+            Talk to 3dots About Software Engineering
+          </a>
+        </div>
+      </section>
+      {/* APEX_SEO_SECTION_END */}
+    </main>
     );
 }
