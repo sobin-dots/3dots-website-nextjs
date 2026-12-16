@@ -53,11 +53,20 @@ export default function EditBlogPostPage({ params }: { params: Promise<{ id: str
     setFormData({ ...formData, tags: formData.tags?.filter(t => t !== tagToRemove) || [] });
   };
 
+  const MAX_IMAGE_SIZE = 8 * 1024 * 1024; // 8MB
   const [uploading, setUploading] = useState(false);
+  const [imageUploadError, setImageUploadError] = useState("");
 
   const handleFeaturedImageUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
+
+    setImageUploadError("");
+    if (file.size > MAX_IMAGE_SIZE) {
+      setImageUploadError("Image size exceeds the 8MB limit.");
+      e.target.value = "";
+      return;
+    }
 
     setUploading(true);
     const formDataUpload = new FormData();
@@ -68,20 +77,39 @@ export default function EditBlogPostPage({ params }: { params: Promise<{ id: str
         method: "POST",
         body: formDataUpload,
       });
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setImageUploadError(
+          res.status === 413
+            ? data.error || "Image size exceeds the 8MB limit."
+            : data.error || "Failed to upload image."
+        );
+        return;
+      }
       if (data.url) {
         setFormData((prev) => ({ ...prev, image: data.url }));
       }
+    } catch {
+      setImageUploadError("Failed to upload image. Please try again.");
     } finally {
       setUploading(false);
+      e.target.value = "";
     }
   };
 
   const [uploadingThumbnail, setUploadingThumbnail] = useState(false);
+  const [thumbnailUploadError, setThumbnailUploadError] = useState("");
 
   const handleThumbnailUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
+
+    setThumbnailUploadError("");
+    if (file.size > MAX_IMAGE_SIZE) {
+      setThumbnailUploadError("Image size exceeds the 8MB limit.");
+      e.target.value = "";
+      return;
+    }
 
     setUploadingThumbnail(true);
     const formDataUpload = new FormData();
@@ -92,14 +120,24 @@ export default function EditBlogPostPage({ params }: { params: Promise<{ id: str
         method: "POST",
         body: formDataUpload,
       });
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setThumbnailUploadError(
+          res.status === 413
+            ? data.error || "Image size exceeds the 8MB limit."
+            : data.error || "Failed to upload thumbnail."
+        );
+        return;
+      }
       if (data.url) {
         setFormData((prev) => ({ ...prev, thumbnail: data.url }));
       }
     } catch (error) {
       console.error("Thumbnail upload failed", error);
+      setThumbnailUploadError("Failed to upload thumbnail. Please try again.");
     } finally {
       setUploadingThumbnail(false);
+      e.target.value = "";
     }
   };
 
@@ -364,6 +402,9 @@ export default function EditBlogPostPage({ params }: { params: Promise<{ id: str
                   />
                 </label>
               </div>
+              {thumbnailUploadError && (
+                <p className="text-xs font-medium text-rose-500 mt-1">{thumbnailUploadError}</p>
+              )}
             </div>
 
             <div className="space-y-2">
@@ -404,6 +445,9 @@ export default function EditBlogPostPage({ params }: { params: Promise<{ id: str
                   />
                 </label>
               </div>
+              {imageUploadError && (
+                <p className="text-xs font-medium text-rose-500 mt-1">{imageUploadError}</p>
+              )}
             </div>
 
             <div className="space-y-2 pt-4 border-t border-slate-100">

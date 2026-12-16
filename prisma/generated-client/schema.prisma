@@ -45,6 +45,7 @@ model Post {
   reviewComment String?
   status        String    @default("DRAFT")
   thumbnail     String?
+  featured      Boolean   @default(false)
   comments      Comment[]
   author        User?     @relation(fields: [authorId], references: [id])
 }
