@@ -52,7 +52,7 @@ export default function SitemapPage() {
             <Navbar />
             
             {/* Hero Section */}
-            <section className="pt-32 pb-16 px-6 bg-white border-b border-slate-100">
+            <section id="section-overview-1" className="pt-32 pb-16 px-6 bg-white border-b border-slate-100">
                 <div className="max-w-[1200px] mx-auto">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -70,7 +70,7 @@ export default function SitemapPage() {
             </section>
 
             {/* Sitemap Grid */}
-            <section className="py-20 px-6">
+            <section id="section-overview-2" className="py-20 px-6">
                 <div className="max-w-[1200px] mx-auto">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-20">
                         {sections.map((section, idx) => (
