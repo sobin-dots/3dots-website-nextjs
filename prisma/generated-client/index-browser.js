@@ -155,7 +155,8 @@ exports.Prisma.PostScalarFieldEnum = {
   authorId: 'authorId',
   reviewComment: 'reviewComment',
   status: 'status',
-  thumbnail: 'thumbnail'
+  thumbnail: 'thumbnail',
+  featured: 'featured'
 };
 
 exports.Prisma.CommentScalarFieldEnum = {

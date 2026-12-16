@@ -1,6 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
+import { useState } from "react";
 import { useEditor, EditorContent, Node, mergeAttributes, Extension } from "@tiptap/react";
 import StarterKit from "@tiptap/starter-kit";
 import Image from "@tiptap/extension-image";
@@ -78,7 +79,15 @@ interface EditorProps {
     placeholder?: string;
 }
 
-const MenuBar = ({ editor }: { editor: any }) => {
+const MAX_IMAGE_SIZE = 8 * 1024 * 1024; // 8MB
+
+const MenuBar = ({
+    editor,
+    onUploadError,
+}: {
+    editor: any;
+    onUploadError: (msg: string) => void;
+}) => {
     if (!editor) return null;
 
     const addImage = () => {
@@ -88,6 +97,13 @@ const MenuBar = ({ editor }: { editor: any }) => {
         input.onchange = async () => {
             if (input.files?.length) {
                 const file = input.files[0];
+                onUploadError("");
+
+                if (file.size > MAX_IMAGE_SIZE) {
+                    onUploadError("Image size exceeds the 8MB limit.");
+                    return;
+                }
+
                 const formData = new FormData();
                 formData.append("file", file);
 
@@ -96,12 +112,21 @@ const MenuBar = ({ editor }: { editor: any }) => {
                         method: "POST",
                         body: formData,
                     });
-                    const data = await res.json();
+                    const data = await res.json().catch(() => ({}));
+                    if (!res.ok) {
+                        onUploadError(
+                            res.status === 413
+                                ? data.error || "Image size exceeds the 8MB limit."
+                                : data.error || "Failed to upload image."
+                        );
+                        return;
+                    }
                     if (data.url) {
                         editor.chain().focus().setImage({ src: data.url }).run();
                     }
                 } catch (error) {
                     console.error("Upload failed", error);
+                    onUploadError("Failed to upload image. Please try again.");
                 }
             }
         };
@@ -322,9 +347,23 @@ export default function RichTextEditor({ content, onChange, placeholder }: Edito
         },
     });
 
+    const [uploadError, setUploadError] = useState("");
+
     return (
         <div className="border border-slate-200 rounded-2xl focus-within:border-brand transition-all relative">
-            <MenuBar editor={editor} />
+            <MenuBar editor={editor} onUploadError={setUploadError} />
+            {uploadError && (
+                <div className="px-4 py-2.5 bg-rose-50 border-b border-rose-100 text-rose-600 text-xs font-medium flex items-center justify-between gap-2">
+                    <span>{uploadError}</span>
+                    <button
+                        type="button"
+                        onClick={() => setUploadError("")}
+                        className="text-rose-400 hover:text-rose-600 font-semibold"
+                    >
+                        Dismiss
+                    </button>
+                </div>
+            )}
             <EditorContent editor={editor} />
         </div>
     );

@@ -4195,6 +4195,7 @@ export namespace Prisma {
     reviewComment: string | null
     status: string | null
     thumbnail: string | null
+    featured: boolean | null
   }
 
   export type PostMaxAggregateOutputType = {
@@ -4216,6 +4217,7 @@ export namespace Prisma {
     reviewComment: string | null
     status: string | null
     thumbnail: string | null
+    featured: boolean | null
   }
 
   export type PostCountAggregateOutputType = {
@@ -4238,6 +4240,7 @@ export namespace Prisma {
     reviewComment: number
     status: number
     thumbnail: number
+    featured: number
     _all: number
   }
 
@@ -4271,6 +4274,7 @@ export namespace Prisma {
     reviewComment?: true
     status?: true
     thumbnail?: true
+    featured?: true
   }
 
   export type PostMaxAggregateInputType = {
@@ -4292,6 +4296,7 @@ export namespace Prisma {
     reviewComment?: true
     status?: true
     thumbnail?: true
+    featured?: true
   }
 
   export type PostCountAggregateInputType = {
@@ -4314,6 +4319,7 @@ export namespace Prisma {
     reviewComment?: true
     status?: true
     thumbnail?: true
+    featured?: true
     _all?: true
   }
 
@@ -4423,6 +4429,7 @@ export namespace Prisma {
     reviewComment: string | null
     status: string
     thumbnail: string | null
+    featured: boolean
     _count: PostCountAggregateOutputType | null
     _avg: PostAvgAggregateOutputType | null
     _sum: PostSumAggregateOutputType | null
@@ -4464,6 +4471,7 @@ export namespace Prisma {
     reviewComment?: boolean
     status?: boolean
     thumbnail?: boolean
+    featured?: boolean
     comments?: boolean | Post$commentsArgs<ExtArgs>
     author?: boolean | Post$authorArgs<ExtArgs>
     _count?: boolean | PostCountOutputTypeDefaultArgs<ExtArgs>
@@ -4489,6 +4497,7 @@ export namespace Prisma {
     reviewComment?: boolean
     status?: boolean
     thumbnail?: boolean
+    featured?: boolean
     author?: boolean | Post$authorArgs<ExtArgs>
   }, ExtArgs["result"]["post"]>
 
@@ -4512,6 +4521,7 @@ export namespace Prisma {
     reviewComment?: boolean
     status?: boolean
     thumbnail?: boolean
+    featured?: boolean
     author?: boolean | Post$authorArgs<ExtArgs>
   }, ExtArgs["result"]["post"]>
 
@@ -4535,9 +4545,10 @@ export namespace Prisma {
     reviewComment?: boolean
     status?: boolean
     thumbnail?: boolean
+    featured?: boolean
   }
 
-  export type PostOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "slug" | "title" | "excerpt" | "content" | "image" | "category" | "readTime" | "published" | "date" | "createdAt" | "updatedAt" | "dislikes" | "likes" | "tags" | "authorId" | "reviewComment" | "status" | "thumbnail", ExtArgs["result"]["post"]>
+  export type PostOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "slug" | "title" | "excerpt" | "content" | "image" | "category" | "readTime" | "published" | "date" | "createdAt" | "updatedAt" | "dislikes" | "likes" | "tags" | "authorId" | "reviewComment" | "status" | "thumbnail" | "featured", ExtArgs["result"]["post"]>
   export type PostInclude<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
     comments?: boolean | Post$commentsArgs<ExtArgs>
     author?: boolean | Post$authorArgs<ExtArgs>
@@ -4576,6 +4587,7 @@ export namespace Prisma {
       reviewComment: string | null
       status: string
       thumbnail: string | null
+      featured: boolean
     }, ExtArgs["result"]["post"]>
     composites: {}
   }
@@ -5020,6 +5032,7 @@ export namespace Prisma {
     readonly reviewComment: FieldRef<"Post", 'String'>
     readonly status: FieldRef<"Post", 'String'>
     readonly thumbnail: FieldRef<"Post", 'String'>
+    readonly featured: FieldRef<"Post", 'Boolean'>
   }
     
 
@@ -26315,7 +26328,8 @@ export namespace Prisma {
     authorId: 'authorId',
     reviewComment: 'reviewComment',
     status: 'status',
-    thumbnail: 'thumbnail'
+    thumbnail: 'thumbnail',
+    featured: 'featured'
   };
 
   export type PostScalarFieldEnum = (typeof PostScalarFieldEnum)[keyof typeof PostScalarFieldEnum]
@@ -26836,6 +26850,7 @@ export namespace Prisma {
     reviewComment?: StringNullableFilter<"Post"> | string | null
     status?: StringFilter<"Post"> | string
     thumbnail?: StringNullableFilter<"Post"> | string | null
+    featured?: BoolFilter<"Post"> | boolean
     comments?: CommentListRelationFilter
     author?: XOR<UserNullableScalarRelationFilter, UserWhereInput> | null
   }
@@ -26860,6 +26875,7 @@ export namespace Prisma {
     reviewComment?: SortOrderInput | SortOrder
     status?: SortOrder
     thumbnail?: SortOrderInput | SortOrder
+    featured?: SortOrder
     comments?: CommentOrderByRelationAggregateInput
     author?: UserOrderByWithRelationInput
   }
@@ -26887,6 +26903,7 @@ export namespace Prisma {
     reviewComment?: StringNullableFilter<"Post"> | string | null
     status?: StringFilter<"Post"> | string
     thumbnail?: StringNullableFilter<"Post"> | string | null
+    featured?: BoolFilter<"Post"> | boolean
     comments?: CommentListRelationFilter
     author?: XOR<UserNullableScalarRelationFilter, UserWhereInput> | null
   }, "id" | "slug">
@@ -26911,6 +26928,7 @@ export namespace Prisma {
     reviewComment?: SortOrderInput | SortOrder
     status?: SortOrder
     thumbnail?: SortOrderInput | SortOrder
+    featured?: SortOrder
     _count?: PostCountOrderByAggregateInput
     _avg?: PostAvgOrderByAggregateInput
     _max?: PostMaxOrderByAggregateInput
@@ -26941,6 +26959,7 @@ export namespace Prisma {
     reviewComment?: StringNullableWithAggregatesFilter<"Post"> | string | null
     status?: StringWithAggregatesFilter<"Post"> | string
     thumbnail?: StringNullableWithAggregatesFilter<"Post"> | string | null
+    featured?: BoolWithAggregatesFilter<"Post"> | boolean
   }
 
   export type CommentWhereInput = {
@@ -28419,6 +28438,7 @@ export namespace Prisma {
     reviewComment?: string | null
     status?: string
     thumbnail?: string | null
+    featured?: boolean
     comments?: CommentCreateNestedManyWithoutPostInput
     author?: UserCreateNestedOneWithoutPostsInput
   }
@@ -28443,6 +28463,7 @@ export namespace Prisma {
     reviewComment?: string | null
     status?: string
     thumbnail?: string | null
+    featured?: boolean
     comments?: CommentUncheckedCreateNestedManyWithoutPostInput
   }
 
@@ -28465,6 +28486,7 @@ export namespace Prisma {
     reviewComment?: NullableStringFieldUpdateOperationsInput | string | null
     status?: StringFieldUpdateOperationsInput | string
     thumbnail?: NullableStringFieldUpdateOperationsInput | string | null
+    featured?: BoolFieldUpdateOperationsInput | boolean
     comments?: CommentUpdateManyWithoutPostNestedInput
     author?: UserUpdateOneWithoutPostsNestedInput
   }
@@ -28489,6 +28511,7 @@ export namespace Prisma {
     reviewComment?: NullableStringFieldUpdateOperationsInput | string | null
     status?: StringFieldUpdateOperationsInput | string
     thumbnail?: NullableStringFieldUpdateOperationsInput | string | null
+    featured?: BoolFieldUpdateOperationsInput | boolean
     comments?: CommentUncheckedUpdateManyWithoutPostNestedInput
   }
 
@@ -28512,6 +28535,7 @@ export namespace Prisma {
     reviewComment?: string | null
     status?: string
     thumbnail?: string | null
+    featured?: boolean
   }
 
   export type PostUpdateManyMutationInput = {
@@ -28533,6 +28557,7 @@ export namespace Prisma {
     reviewComment?: NullableStringFieldUpdateOperationsInput | string | null
     status?: StringFieldUpdateOperationsInput | string
     thumbnail?: NullableStringFieldUpdateOperationsInput | string | null
+    featured?: BoolFieldUpdateOperationsInput | boolean
   }
 
   export type PostUncheckedUpdateManyInput = {
@@ -28555,6 +28580,7 @@ export namespace Prisma {
     reviewComment?: NullableStringFieldUpdateOperationsInput | string | null
     status?: StringFieldUpdateOperationsInput | string
     thumbnail?: NullableStringFieldUpdateOperationsInput | string | null
+    featured?: BoolFieldUpdateOperationsInput | boolean
   }
 
   export type CommentCreateInput = {
@@ -30324,6 +30350,7 @@ export namespace Prisma {
     reviewComment?: SortOrder
     status?: SortOrder
     thumbnail?: SortOrder
+    featured?: SortOrder
   }
 
   export type PostAvgOrderByAggregateInput = {
@@ -30350,6 +30377,7 @@ export namespace Prisma {
     reviewComment?: SortOrder
     status?: SortOrder
     thumbnail?: SortOrder
+    featured?: SortOrder
   }
 
   export type PostMinOrderByAggregateInput = {
@@ -30371,6 +30399,7 @@ export namespace Prisma {
     reviewComment?: SortOrder
     status?: SortOrder
     thumbnail?: SortOrder
+    featured?: SortOrder
   }
 
   export type PostSumOrderByAggregateInput = {
@@ -32056,6 +32085,7 @@ export namespace Prisma {
     reviewComment?: string | null
     status?: string
     thumbnail?: string | null
+    featured?: boolean
     comments?: CommentCreateNestedManyWithoutPostInput
   }
 
@@ -32078,6 +32108,7 @@ export namespace Prisma {
     reviewComment?: string | null
     status?: string
     thumbnail?: string | null
+    featured?: boolean
     comments?: CommentUncheckedCreateNestedManyWithoutPostInput
   }
 
@@ -32159,6 +32190,7 @@ export namespace Prisma {
     reviewComment?: StringNullableFilter<"Post"> | string | null
     status?: StringFilter<"Post"> | string
     thumbnail?: StringNullableFilter<"Post"> | string | null
+    featured?: BoolFilter<"Post"> | boolean
   }
 
   export type CommentCreateWithoutPostInput = {
@@ -32315,6 +32347,7 @@ export namespace Prisma {
     reviewComment?: string | null
     status?: string
     thumbnail?: string | null
+    featured?: boolean
     author?: UserCreateNestedOneWithoutPostsInput
   }
 
@@ -32338,6 +32371,7 @@ export namespace Prisma {
     reviewComment?: string | null
     status?: string
     thumbnail?: string | null
+    featured?: boolean
   }
 
   export type PostCreateOrConnectWithoutCommentsInput = {
@@ -32375,6 +32409,7 @@ export namespace Prisma {
     reviewComment?: NullableStringFieldUpdateOperationsInput | string | null
     status?: StringFieldUpdateOperationsInput | string
     thumbnail?: NullableStringFieldUpdateOperationsInput | string | null
+    featured?: BoolFieldUpdateOperationsInput | boolean
     author?: UserUpdateOneWithoutPostsNestedInput
   }
 
@@ -32398,6 +32433,7 @@ export namespace Prisma {
     reviewComment?: NullableStringFieldUpdateOperationsInput | string | null
     status?: StringFieldUpdateOperationsInput | string
     thumbnail?: NullableStringFieldUpdateOperationsInput | string | null
+    featured?: BoolFieldUpdateOperationsInput | boolean
   }
 
   export type JobApplicationCreateWithoutJobInput = {
@@ -33321,6 +33357,7 @@ export namespace Prisma {
     reviewComment?: string | null
     status?: string
     thumbnail?: string | null
+    featured?: boolean
   }
 
   export type NotificationUpdateWithoutUserInput = {
@@ -33369,6 +33406,7 @@ export namespace Prisma {
     reviewComment?: NullableStringFieldUpdateOperationsInput | string | null
     status?: StringFieldUpdateOperationsInput | string
     thumbnail?: NullableStringFieldUpdateOperationsInput | string | null
+    featured?: BoolFieldUpdateOperationsInput | boolean
     comments?: CommentUpdateManyWithoutPostNestedInput
   }
 
@@ -33391,6 +33429,7 @@ export namespace Prisma {
     reviewComment?: NullableStringFieldUpdateOperationsInput | string | null
     status?: StringFieldUpdateOperationsInput | string
     thumbnail?: NullableStringFieldUpdateOperationsInput | string | null
+    featured?: BoolFieldUpdateOperationsInput | boolean
     comments?: CommentUncheckedUpdateManyWithoutPostNestedInput
   }
 
@@ -33413,6 +33452,7 @@ export namespace Prisma {
     reviewComment?: NullableStringFieldUpdateOperationsInput | string | null
     status?: StringFieldUpdateOperationsInput | string
     thumbnail?: NullableStringFieldUpdateOperationsInput | string | null
+    featured?: BoolFieldUpdateOperationsInput | boolean
   }
 
   export type CommentCreateManyPostInput = {
