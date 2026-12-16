@@ -77,7 +77,7 @@ export default function AIEngineeringPage() {
             <Navbar />
             
             {/* Header / Hero Section - Matching About Style */}
-            <section className="relative w-full bg-linear-to-b from-slate-50 to-white pt-32 pb-12 border-b border-slate-100 overflow-hidden mb-16">
+            <section id="section-overview-1" className="relative w-full bg-linear-to-b from-slate-50 to-white pt-32 pb-12 border-b border-slate-100 overflow-hidden mb-16">
                 <div className="absolute inset-0 z-0 bg-white">
                     <div className="absolute inset-0 opacity-[0.02]" style={{ backgroundImage: 'linear-gradient(#000 1px, transparent 1px), linear-gradient(90deg, #000 1px, transparent 1px)', backgroundSize: '40px 40px' }}></div>
                     <div className="absolute top-0 right-0 w-1/2 h-full bg-linear-to-l from-brand/5 to-transparent z-10"></div>
@@ -119,7 +119,7 @@ export default function AIEngineeringPage() {
             </section>
 
             {/* Service Grid - Clean & Minimal */}
-            <section className="py-24 px-6 max-w-[1200px] mx-auto">
+            <section id="section-overview-2" className="py-24 px-6 max-w-[1200px] mx-auto">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-20">
                     {services.map((service, idx) => (
                         <motion.div
@@ -145,7 +145,7 @@ export default function AIEngineeringPage() {
             </section>
 
             {/* Standard Footer Style CTA */}
-            <section className="py-24 px-6 bg-white">
+            <section id="section-overview-3" className="py-24 px-6 bg-white">
                 <div className="max-w-[1240px] mx-auto bg-[#0F172A] p-12 md:p-24 rounded-[3.5rem] text-white flex flex-col md:flex-row items-center justify-between gap-12 relative overflow-hidden group">
                     <div className="absolute top-0 right-0 w-1/2 h-full bg-brand/5 blur-[100px] pointer-events-none group-hover:scale-110 transition-transform duration-[3s]"></div>
                     <div className="max-w-2xl relative z-10 text-center md:text-left">
