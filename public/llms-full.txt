@@ -1,0 +1,59 @@
+# 3dots — Extended AI Grounding Index
+> 3dots business operations, products, and services.
+
+## Organization
+- Name: 3dots
+- Website: https://3dots.co
+- Industry: Software & Technology
+- Headquarters / Service Areas: Nagercoil
+
+## Indexed Routes & Summaries
+### 3dots | Software & Technology in Nagercoil
+- URL: https://3dots.co
+- Primary Heading: We build technology that powers enterprises, growing businesses, and startups.
+- Summary: Discover 3dots in Nagercoil for Software & Technology. Explore our engineering capabilities and contact our team today.
+
+### Launchpad | 3dots — Nagercoil
+- URL: https://3dots.co/launchpad
+- Primary Heading: Turn Your Idea Into a Working   MVP in Just 15 Days.
+- Summary: Explore Launchpad by 3dots in Nagercoil. Learn how our software & technology team delivers scalable solutions — get in touch today.
+
+### Careers at 3dots | Engineering Jobs in Nagercoil
+- URL: https://3dots.co/careers
+- Primary Heading: Join Our Team.
+- Summary: Join 3dots in Nagercoil. Explore open software engineering, AI, and product roles and build high-impact technology.
+
+### Blog & Engineering Insights | 3dots
+- URL: https://3dots.co/blog
+- Primary Heading: Insights & Ideas.
+- Summary: Read technical articles, AI engineering guides, and product development insights from the 3dots team.
+
+### Contact 3dots | Nagercoil
+- URL: https://3dots.co/contact
+- Primary Heading: Let's Build Together.
+- Summary: Get in touch with 3dots in Nagercoil to discuss your software engineering, MVP launchpad, or AI automation project.
+
+### Software Engineering | 3dots — Nagercoil
+- URL: https://3dots.co/services/software-engineering
+- Primary Heading: Software Engineering.
+- Summary: Explore Software Engineering by 3dots in Nagercoil. Learn how our software & technology team delivers scalable solutions — get in touch today.
+
+### 3dots | Your Virtual CTO
+- URL: https://3dots.co/services/ai-engineering
+- Primary Heading: AI Engineering.
+- Summary: We handle all the software development domain of any company. Software Development, Startup Launch Pad, Workflow Automation.
+
+### 3dots | Your Virtual CTO
+- URL: https://3dots.co/services/it-ai-consulting
+- Primary Heading: IT & AI Consulting.
+- Summary: We handle all the software development domain of any company. Software Development, Startup Launch Pad, Workflow Automation.
+
+### 3dots | Your Virtual CTO
+- URL: https://3dots.co/about
+- Primary Heading: About Us.
+- Summary: We handle all the software development domain of any company. Software Development, Startup Launch Pad, Workflow Automation.
+
+### 3dots | Your Virtual CTO
+- URL: https://3dots.co/sitemap
+- Primary Heading: Website Sitemap
+- Summary: We handle all the software development domain of any company. Software Development, Startup Launch Pad, Workflow Automation.
