@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import HeroSection from "./components/HeroSection";
@@ -7,6 +8,13 @@ import ValuesSection from "./components/ValuesSection";
 import LaunchpadSection from "@/components/LaunchpadSection";
 import EcosystemSection from "./components/EcosystemSection";
 import Partners from "@/components/Partners";
+
+export const metadata: Metadata = {
+  title: "About 3dots | Software & Technology Partner in Nagercoil",
+  description: "Learn about 3dots, our engineering team in Nagercoil, and how we partner with startups and enterprises on software & technology.",
+  alternates: { canonical: "https://3dots.co/about" },
+  openGraph: { title: "About 3dots | Software & Technology Partner in Nagercoil", description: "Learn about 3dots, our engineering team in Nagercoil, and how we partner with startups and enterprises on software & technology.", url: "https://3dots.co/about" },
+};
 
 export default function AboutPage() {
     return (
