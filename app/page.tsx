@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import ServicesSection from "@/components/ServicesSection";
@@ -13,18 +14,25 @@ import Footer from "@/components/Footer";
 import AboutSectionVar2 from "@/components/AboutSectionVar2";
 import Partners from "@/components/Partners";
 
+export const metadata: Metadata = {
+  title: "3dots | Software & Technology in Nagercoil",
+  description: "Discover 3dots in Nagercoil for Software & Technology. Explore our engineering capabilities and contact our team today.",
+  alternates: { canonical: "https://3dots.co" },
+  openGraph: { title: "3dots | Software & Technology in Nagercoil", description: "Discover 3dots in Nagercoil for Software & Technology. Explore our engineering capabilities and contact our team today.", url: "https://3dots.co" },
+};
+
 export default function Home() {
   return (
     <main className="min-h-screen text-slate-800 pb-0 relative bg-[#F4F6FB]">
       <Navbar />
       <HeroSection />
-      <section className=" mx-auto bg-white">
+      <section id="section-overview-1" className=" mx-auto bg-white">
         <ServicesSectionVar6 />
       </section>
 
       {/* Services Section Variants for Preview */}
       <ServicesSection />
-  <section className=" mx-auto bg-white">
+  <section id="section-overview-2" className=" mx-auto bg-white">
       <InfrastructureSectionVar3 />
   </section>
       <StatsSectionVar9 />
