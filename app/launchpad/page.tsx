@@ -1,3 +1,4 @@
+import LaunchpadGeoSection from '@/components/geo/LaunchpadGeoSection';
 "use client";
 
 import Navbar from "@/components/Navbar";
@@ -45,6 +46,7 @@ export default function LaunchpadPage() {
             <LaunchpadCTA />
 
 
+            <LaunchpadGeoSection />
             <Footer />
         </main>
     );
