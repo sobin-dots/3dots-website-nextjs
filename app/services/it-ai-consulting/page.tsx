@@ -1,3 +1,4 @@
+import ItAiConsultingGeoSection from '@/components/geo/ItAiConsultingGeoSection';
 "use client";
 
 import Navbar from "@/components/Navbar";
@@ -116,6 +117,7 @@ export default function ITAIConsultingPage() {
                 </div>
             </section>
 
+            <ItAiConsultingGeoSection />
             <Footer />
         </main>
     );
