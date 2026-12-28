@@ -1,4 +1,5 @@
 "use client";
+import AiEngineeringGeoSection from '@/components/geo/AiEngineeringGeoSection';
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -158,6 +159,7 @@ export default function AIEngineeringPage() {
                 </div>
             </section>
 
+            <AiEngineeringGeoSection />
             <Footer />
         </main>
     );
