@@ -1,4 +1,5 @@
 "use client";
+import SoftwareEngineeringGeoSection from '@/components/geo/SoftwareEngineeringGeoSection';
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -144,6 +145,7 @@ export default function SoftwareEngineeringPage() {
                 </div>
             </section>
 
+            <SoftwareEngineeringGeoSection />
             <Footer />
         </main>
     );
